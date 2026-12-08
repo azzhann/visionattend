@@ -1,0 +1,131 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VisionAttend | Smart Attendance Management</title>
+<meta name="description" content="VisionAttend is a cloud-based workplace attendance management system featuring face recognition, GPS workplace verification, remote work management and automated attendance reminders.">
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;background:#100d13;color:#f7f3f6;line-height:1.7}
+header{padding:24px 8%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #352b35}
+.logo{font-size:25px;font-weight:800;color:#fff}
+.logo span{color:#bd4566}
+nav a{color:#ddd;text-decoration:none;margin-left:25px;font-size:14px}
+.hero{padding:110px 8% 100px;background:radial-gradient(ellipse at 80% 30%,#532239 0%,#21121d 42%,#100d13 75%)}
+.tag{color:#ed9ab2;font-size:13px;letter-spacing:2px;text-transform:uppercase}
+h1{font-size:clamp(42px,7vw,76px);line-height:1.12;max-width:850px;margin:22px 0}
+h1 span{color:#d66b8b}
+.hero p{max-width:650px;color:#c8bdc5;font-size:17px}
+.section{padding:80px 8%}
+.section h2{font-size:34px;margin-bottom:18px}
+.muted{color:#b9adb7;max-width:750px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px;margin-top:35px}
+.card{background:#1d1720;border:1px solid #382a37;border-radius:14px;padding:25px}
+.card h3{color:#f0a0b8;margin-bottom:10px}
+.card p{color:#c5bac3;font-size:14px}
+.workflow{background:#1a141c}
+footer{padding:30px 8%;border-top:1px solid #352b35;color:#a99da7;font-size:13px}
+@media(max-width:600px){nav{display:none}.hero{padding-top:75px}.section{padding:60px 7%}}
+</style>
+</head>
+
+<body>
+<header>
+  <div class="logo">Vision<span>Attend</span></div>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#features">Features</a>
+    <a href="#technology">Technology</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero">
+  <div class="tag">Smart Workplace Attendance System</div>
+  <h1>Smarter Attendance.<br><span>Better Workplaces.</span></h1>
+  <p>
+    VisionAttend is a cloud-based workplace attendance management
+    application designed to simplify employee attendance tracking
+    through face recognition, GPS workplace verification and
+    centralized workforce management.
+  </p>
+</section>
+
+<section class="section" id="about">
+  <h2>About VisionAttend</h2>
+  <p class="muted">
+    VisionAttend aims to provide a convenient and structured
+    attendance management experience for organizations and their
+    employees. The mobile application supports employee and
+    administrator workflows, with attendance records managed
+    through a cloud-based backend.
+  </p>
+</section>
+
+<section class="section workflow" id="features">
+  <h2>Core Features</h2>
+  <p class="muted">Key capabilities designed for modern workplace management.</p>
+  <div class="grid">
+    <div class="card">
+      <h3>Face Recognition</h3>
+      <p>Face recognition-based identity verification for employee attendance operations.</p>
+    </div>
+    <div class="card">
+      <h3>Punch In & Punch Out</h3>
+      <p>Digital recording of employee arrival and departure times.</p>
+    </div>
+    <div class="card">
+      <h3>GPS Verification</h3>
+      <p>Workplace location verification using configured geographical coordinates and radius.</p>
+    </div>
+    <div class="card">
+      <h3>Remote Work Management</h3>
+      <p>Support for approved remote work arrangements and employee attendance workflows.</p>
+    </div>
+    <div class="card">
+      <h3>Email Reminders</h3>
+      <p>Planned automated Punch In and Punch Out email reminders for employees.</p>
+    </div>
+    <div class="card">
+      <h3>Administration</h3>
+      <p>Administrative tools for managing employee information and attendance records.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="technology">
+  <h2>Cloud Technology</h2>
+  <p class="muted">
+    VisionAttend is designed around a mobile application and
+    cloud-based architecture, using AWS services to support
+    authentication, application logic, data storage and face
+    recognition workflows.
+  </p>
+  <div class="grid">
+    <div class="card"><h3>Amazon Cognito</h3><p>User authentication and account management.</p></div>
+    <div class="card"><h3>AWS Lambda</h3><p>Backend application logic and attendance processing.</p></div>
+    <div class="card"><h3>Amazon DynamoDB</h3><p>Cloud database for application records.</p></div>
+    <div class="card"><h3>Amazon S3</h3><p>Cloud storage for application face image data.</p></div>
+    <div class="card"><h3>Amazon Rekognition</h3><p>Face analysis and recognition capabilities.</p></div>
+    <div class="card"><h3>Amazon SES</h3><p>Email delivery service planned for attendance reminders.</p></div>
+  </div>
+</section>
+
+<section class="section workflow">
+  <h2>Our Purpose</h2>
+  <p class="muted">
+    To make workplace attendance management more accessible,
+    organized and efficient through mobile technology and
+    cloud-based services.
+  </p>
+</section>
+</main>
+
+<footer>
+  © 2026 VisionAttend. Project information and system overview.
+</footer>
+</body>
+</html>
